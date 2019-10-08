@@ -1,6 +1,6 @@
 Welcome to the mbed-cloud-client-example_WizFi360 wiki!
 
-# WizFi360 mbed Pelion client example 
+# WizFi360 Arm® Pelion (mbed cloud) client example 
 
 <p align="center">
   <img width="70%" src="K64F_WizFi360.jpg" />
