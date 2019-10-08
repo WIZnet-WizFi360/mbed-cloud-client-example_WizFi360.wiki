@@ -81,9 +81,15 @@ Welcome to the mbed-cloud-client-example_WizFi360 wiki!
   <img width="70%" src="datalog.png" />
 </p>
 
-- Pelion result
+## Pelion result
+- Device Registered
+<p align="center">
+  <img width="100%" src="P6.png" />
+</p>
+
 - If Pushes K64F button changed Pelion data.
 
 <p align="center">
+<img width="70%" src="P7.png" />
   <img width="70%" src="P1.png" />
 </p>
