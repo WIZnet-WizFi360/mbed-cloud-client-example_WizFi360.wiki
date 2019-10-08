@@ -39,7 +39,7 @@ Welcome to the mbed-cloud-client-example_WizFi360 wiki!
  - Check mbed_app.json
 
 <p align="center">
-  <img width="70%" src="M3.png" />
+  <img width="100%" src="M3.png" />
 </p>
 
 ## Arm Pelion Setting
@@ -48,13 +48,13 @@ Welcome to the mbed-cloud-client-example_WizFi360 wiki!
  - Create API Key 
 
  <p align="center">
-  <img width="70%" src="P2.png" />
+  <img width="100%" src="P2.png" />
 </p>
 
 - Create Device Certificates
 
  <p align="center">
-  <img width="70%" src="P3.png" />
+  <img width="100%" src="P3.png" />
 </p>
 
 - Save Certificate File
