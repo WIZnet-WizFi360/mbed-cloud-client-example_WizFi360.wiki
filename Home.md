@@ -60,25 +60,25 @@ Welcome to the mbed-cloud-client-example_WizFi360 wiki!
 - Save Certificate File
 
 <p align="center">
-  <img width="70%" src="P4.png" />
+  <img width="100%" src="P4.png" />
 </p>
 
 - Copy Certificate File in Project folder
 
 <p align="center">
-  <img width="70%" src="P5.png" />
+  <img width="100%" src="P5.png" />
 </p>
 
 ## Build Program and Run Program
 
 <p align="center">
-  <img width="50%" src="M6.png" />
+  <img width="100%" src="M6.png" />
 </p>
 
 - Run Program log
 
 <p align="center">
-  <img width="70%" src="datalog.png" />
+  <img width="100%" src="datalog.png" />
 </p>
 
 ## Pelion result
@@ -90,6 +90,6 @@ Welcome to the mbed-cloud-client-example_WizFi360 wiki!
 - If Pushes K64F button changed Pelion data.
 
 <p align="center">
-<img width="70%" src="P7.png" />
-  <img width="70%" src="P1.png" />
+<img width="100%" src="P7.png" />
+<img width="100%" src="P1.png" />
 </p>
