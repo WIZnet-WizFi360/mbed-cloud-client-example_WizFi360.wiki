@@ -33,7 +33,7 @@ Welcome to the mbed-cloud-client-example_WizFi360 wiki!
  - Input "mbed deploy" in terminal
 
  <p align="center">
-  <img width="70%" src="M5.png" />
+  <img width="100%" src="M5.png" />
 </p>
 
  - Check mbed_app.json
